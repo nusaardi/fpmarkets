@@ -1,0 +1,139 @@
+:root {
+    --fp-blue: #00BDFF;
+    --fp-dark: #0b132b;
+    --text-color: #334155;
+    /* Dark slate for text */
+    --bg-color: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background: var(--bg-color);
+    color: var(--text-color);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+header {
+    padding: 1rem 0;
+    text-align: center;
+    /* Center logo */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.logo {
+    height: 60px;
+    /* Adjust based on actual logo aspect ratio */
+    width: auto;
+    display: block;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* Center content vertically and horizontally */
+    text-align: center;
+}
+
+.content-wrapper {
+    max-width: 800px;
+    animation: fadeIn 1s ease-out;
+}
+
+.headline {
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    line-height: 1.1;
+    color: var(--fp-dark);
+    /* Solid dark color */
+}
+
+.subheadline {
+    font-size: 1.25rem;
+    color: #64748b;
+    /* Slate 500 */
+    margin-bottom: 3rem;
+    font-weight: 300;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--fp-blue);
+    color: #fff;
+    text-decoration: none;
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 189, 255, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 189, 255, 0.5);
+    background-color: #33caff;
+    /* Slightly lighter on hover */
+}
+
+footer {
+    text-align: center;
+    padding: 2rem 0;
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .headline {
+        font-size: 2.5rem;
+    }
+
+    .logo {
+        height: 40px;
+        margin: 0 auto;
+        /* Center logo on mobile */
+    }
+
+    header {
+        text-align: center;
+    }
+}
